@@ -63,6 +63,7 @@ h2{font-size:clamp(44px,8vw,88px)}
 .hero__scroll{position:absolute;bottom:22px;left:50%;translate:-50% 0;width:22px;height:34px;border:1.5px solid rgba(255,255,255,.7);border-radius:12px;display:none}
 .hero__scroll span{position:absolute;top:7px;left:50%;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:wheel 1.8s ease-in-out infinite}
 @keyframes wheel{50%{transform:translateY(8px);opacity:.3}}
+@media(max-width:899px){.hero__content{padding-bottom:150px}.hero .slider__dots{bottom:112px}}
 @media(min-width:900px){.hero__scroll{display:block}.hero .slide img{object-position:50% 45%}}
 
 /* nav over the dark hero, cream pill after scrolling */
