@@ -35,10 +35,10 @@ const par = [...document.querySelectorAll('.parallax')];
 const tick = () => {
   const h = innerHeight;
   par.forEach(el => {
-    const r = el.getBoundingClientRect();
+    const r = el.parentElement.getBoundingClientRect();
     if (r.bottom < 0 || r.top > h) return;
     const p = (r.top + r.height / 2 - h / 2) / h;
-    el.style.backgroundPosition = `center ${50 + p * 18}%`;
+    el.style.transform = `translateY(${p * -5}%)`;
   });
   requestAnimationFrame(tick);
 };
