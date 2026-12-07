@@ -26,7 +26,8 @@ setDot();
 setInterval(() => {
   if (paused || document.hidden) return;
   idx = (idx + 1) % slides.length;
-  slides[idx].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+  const dir = getComputedStyle(track).direction === 'rtl' ? -1 : 1;
+  track.scrollTo({ left: dir * idx * track.clientWidth, behavior: 'smooth' });
 }, 4500);
 
 // gentle parallax on gallery photos

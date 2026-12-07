@@ -41,7 +41,7 @@ h2{font-size:clamp(44px,8vw,88px)}
 .hero__sub{color:var(--muted);max-width:30ch;margin-top:10px}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .hero__media{position:relative}
-.hero__badge{position:absolute;width:clamp(110px,26vw,170px);height:auto;bottom:-34px;inset-inline-start:-14px;filter:drop-shadow(0 12px 24px rgba(42,29,22,.28));animation:bob 6s ease-in-out infinite}
+.hero__badge{position:absolute;width:clamp(110px,26vw,170px);height:auto;bottom:-34px;inset-inline-end:-14px;filter:drop-shadow(0 12px 24px rgba(42,29,22,.28));animation:bob 6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-8px) rotate(-3deg)}}
 @media(min-width:900px){.hero{grid-template-columns:1fr 1.05fr}}
 
