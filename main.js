@@ -12,11 +12,11 @@ document.querySelectorAll('.reveal, .g').forEach(el => io.observe(el));
 // hero slider: swipeable, auto-advances sideways
 const track = document.querySelector('.slider__track');
 const slides = [...track.children];
-const dotsBox = document.querySelector('.slider__dots');
+const dotsBox = document.querySelector('.hero .slider__dots');
 slides.forEach(() => dotsBox.appendChild(document.createElement('i')));
 const dots = [...dotsBox.children];
 let idx = 0, paused = false;
-const setDot = () => dots.forEach((d, i) => d.classList.toggle('on', i === idx));
+const setDot = () => { dots.forEach((d, i) => d.classList.toggle('on', i === idx)); slides.forEach((sl, i) => sl.classList.toggle('is-on', i === idx)); };
 track.addEventListener('scroll', () => {
   idx = Math.round(Math.abs(track.scrollLeft) / track.clientWidth); setDot();
 }, { passive: true });
@@ -28,7 +28,7 @@ setInterval(() => {
   idx = (idx + 1) % slides.length;
   const dir = getComputedStyle(track).direction === 'rtl' ? -1 : 1;
   track.scrollTo({ left: dir * idx * track.clientWidth, behavior: 'smooth' });
-}, 4500);
+}, 5500);
 
 // gentle parallax on gallery photos
 const par = [...document.querySelectorAll('.parallax')];
