@@ -6,6 +6,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body,main{overflow-x:clip}
 body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:hidden;padding-bottom:76px}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
@@ -48,7 +49,7 @@ h2{font-size:clamp(44px,8vw,88px)}
 .crest__line{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7));max-width:120px}
 .crest__line:last-child{transform:scaleX(-1)}
 @keyframes crestIn{from{opacity:0;transform:translateY(14px) scale(.85)}}
-.hero__est{font:600 12px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--saffron);margin-top:14px}
+.hero__est{font:600 12px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--saffron);margin-top:14px;text-shadow:0 1px 10px rgba(0,0,0,.8),0 0 2px rgba(0,0,0,.6)}
 .hero h1{font-size:clamp(48px,12vw,120px);line-height:.92;margin-top:10px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
 .hero__tag{font:500 clamp(19px,2.6vw,26px)/1.2 var(--serif);margin-top:10px;opacity:.92}
 .hero__cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
@@ -90,7 +91,7 @@ h2{font-size:clamp(44px,8vw,88px)}
 .slider__dots i.on{width:22px;background:#fff}
 
 /* ribbon */
-.ribbon{background:var(--ink);color:var(--cream);overflow:hidden;padding:16px 0;transform:rotate(-1.2deg);margin:20px -10px}
+.ribbon{background:var(--ink);color:var(--cream);overflow:hidden;padding:16px 0;transform:rotate(-1.2deg) scaleX(1.04);margin:20px 0}
 .ribbon__inner{display:flex;gap:28px;width:max-content;font:700 22px var(--serif);animation:slide 28s linear infinite}
 .ribbon__inner span:nth-child(even){color:var(--saffron)}
 @keyframes slide{to{transform:translateX(50%)}}
