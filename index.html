@@ -13,18 +13,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
+<script>(function(){try{var p=JSON.parse(localStorage.getItem('hanania_a11y_v1')||'null');if(!p)return;var c=document.documentElement.classList;if(p.text>100)c.add('a11y-text-'+p.text);if(p.contrast!=='off')c.add('a11y-contrast-'+p.contrast);if(p.lines!=='normal')c.add('a11y-lines-'+p.lines);['links','font','headings','motion','cursor'].forEach(function(k){if(p[k])c.add('a11y-'+k)})}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#content">דלג לתוכן הראשי</a>
 
 <main id="top">
 
   <section class="hero">
     <div class="slider" id="slider" aria-roledescription="carousel" aria-label="תמונות מהדוכן">
-      <div class="slider__track">
-        <figure class="slide"><img src="img/hero-pita.webp" alt="פיתה שווארמה עגל עם פטרוזיליה" width="1500" height="1874" fetchpriority="high"></figure>
-        <figure class="slide"><img src="img/hero-spit.webp" alt="שיפוד השווארמה על הגריל" width="1500" height="1874" loading="lazy" style="object-position:30% 50%"></figure>
-        <figure class="slide"><img src="img/hero-schnitzel.webp" alt="שניצל בבאגט עם צ׳יפס" width="1500" height="1875" loading="lazy"></figure>
+      <div class="slider__track" tabindex="0" aria-label="מצגת תמונות. אפשר לגלול עם החיצים">
+        <figure class="slide" role="group" aria-roledescription="שקופית" aria-label="1 מתוך 3"><img src="img/hero-pita.webp" alt="פיתה שווארמה עגל עם פטרוזיליה" width="1500" height="1874" fetchpriority="high"></figure>
+        <figure class="slide" role="group" aria-roledescription="שקופית" aria-label="2 מתוך 3"><img src="img/hero-spit.webp" alt="שיפוד השווארמה על הגריל" width="1500" height="1874" loading="lazy" style="object-position:30% 50%"></figure>
+        <figure class="slide" role="group" aria-roledescription="שקופית" aria-label="3 מתוך 3"><img src="img/hero-schnitzel.webp" alt="שניצל בבאגט עם צ׳יפס" width="1500" height="1875" loading="lazy"></figure>
       </div>
     </div>
     <div class="hero__shade" aria-hidden="true"></div>
@@ -35,16 +37,17 @@
         <img src="img/logo.webp" alt="הסמל של שווארמה חנניה" width="600" height="544">
         <span class="crest__line" aria-hidden="true"></span>
       </div>
-      <p class="hero__est">Kiryat Shmona · כשר למהדרין</p>
+      <p class="hero__est"><span lang="en">Kiryat Shmona</span> · כשר למהדרין</p>
       <h1>שווארמה חנניה</h1>
       <p class="hero__tag">טעם ברמה אחרת.</p>
       <div class="hero__cta">
         <a class="btn" href="tel:+972522523104">התקשרו להזמנה</a>
-        <a class="btn btn--light" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%AA%D7%9C%20%D7%97%D7%99%2088%20%D7%A7%D7%A8%D7%99%D7%99%D7%AA%20%D7%A9%D7%9E%D7%95%D7%A0%D7%94&navigate=yes" target="_blank" rel="noopener">נווטו ב־Waze</a>
+        <a class="btn btn--light" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%AA%D7%9C%20%D7%97%D7%99%2088%20%D7%A7%D7%A8%D7%99%D7%99%D7%AA%20%D7%A9%D7%9E%D7%95%D7%A0%D7%94&navigate=yes" target="_blank" rel="noopener">נווטו ב־Waze <span class="sr">(נפתח בחלון חדש)</span></a>
       </div>
     </div>
 
     <div class="slider__dots" aria-hidden="true"></div>
+    <button class="slider__pause" type="button" aria-pressed="false" aria-label="עצירת מצגת התמונות"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
     <a class="hero__scroll" href="#menu" aria-label="לתפריט"><span></span></a>
   </section>
 
@@ -55,7 +58,7 @@
     </div>
   </div>
 
-  <section class="intro">
+  <section class="intro" id="content" tabindex="-1">
     <p class="intro__kicker">שדרות תל חי 88 · קריית שמונה</p>
     <p class="intro__big"><span class="ln"><span>נכנסים,</span></span> <span class="ln"><span>מזמינים,</span></span> <span class="ln"><span><em>אוכלים חם.</em></span></span></p>
     <p class="intro__small">שווארמה, שיפודיה ומזון מהיר, בשורה של שי הספר.</p>
@@ -65,7 +68,7 @@
     <div class="menu__bg" aria-hidden="true"><img src="img/menu-spit.webp" alt="" width="1800" height="1195" loading="lazy"></div>
 
     <div class="menu__head">
-      <p class="eyebrow">The Menu</p>
+      <p class="eyebrow" lang="en">The Menu</p>
       <h2>ארוחות</h2>
       <p class="menu__note">כל ארוחה מגיעה עם צ׳יפס ושתייה.</p>
     </div>
@@ -73,24 +76,24 @@
     <div class="menu__group reveal">
       <h3>שווארמה עגל</h3>
       <ul class="menu__list">
-        <li><span class="item">בפיתה</span><span class="dots"></span><span class="price">60<small>₪</small></span></li>
-        <li><span class="item">בבאגט</span><span class="dots"></span><span class="price">65<small>₪</small></span></li>
-        <li><span class="item">בלאפה</span><span class="dots"></span><span class="price">65<small>₪</small></span></li>
+        <li><span class="item">בפיתה</span><span class="dots" aria-hidden="true"></span><span class="price"><span class="sr">מחיר: </span>60<small aria-hidden="true">₪</small><span class="sr"> שקלים</span></span></li>
+        <li><span class="item">בבאגט</span><span class="dots" aria-hidden="true"></span><span class="price"><span class="sr">מחיר: </span>65<small aria-hidden="true">₪</small><span class="sr"> שקלים</span></span></li>
+        <li><span class="item">בלאפה</span><span class="dots" aria-hidden="true"></span><span class="price"><span class="sr">מחיר: </span>65<small aria-hidden="true">₪</small><span class="sr"> שקלים</span></span></li>
       </ul>
     </div>
 
     <div class="menu__group reveal">
       <h3>שניצל</h3>
       <ul class="menu__list">
-        <li><span class="item">בפיתה</span><span class="dots"></span><span class="price">50<small>₪</small></span></li>
-        <li><span class="item">בבאגט</span><span class="dots"></span><span class="price">55<small>₪</small></span></li>
+        <li><span class="item">בפיתה</span><span class="dots" aria-hidden="true"></span><span class="price"><span class="sr">מחיר: </span>50<small aria-hidden="true">₪</small><span class="sr"> שקלים</span></span></li>
+        <li><span class="item">בבאגט</span><span class="dots" aria-hidden="true"></span><span class="price"><span class="sr">מחיר: </span>55<small aria-hidden="true">₪</small><span class="sr"> שקלים</span></span></li>
       </ul>
     </div>
 
     <div class="menu__group reveal">
       <h3>המבורגר</h3>
       <ul class="menu__list">
-        <li><span class="item">המבורגר</span><span class="dots"></span><span class="price">45<small>₪</small></span></li>
+        <li><span class="item">המבורגר</span><span class="dots" aria-hidden="true"></span><span class="price"><span class="sr">מחיר: </span>45<small aria-hidden="true">₪</small><span class="sr"> שקלים</span></span></li>
       </ul>
     </div>
 
@@ -99,11 +102,11 @@
 
   <section class="wall" id="kosher">
     <div class="wall__text reveal">
-      <p class="eyebrow">Kosher</p>
+      <p class="eyebrow" lang="en">Kosher</p>
       <h2>כשר<br>למהדרין</h2>
       <p>בשרי, בהשגחת הרבנות והמועצה הדתית קריית שמונה. התעודה תלויה בדוכן, בתוקף עד 31.12.2026.</p>
     </div>
-    <a class="hang" href="img/kosher.webp" target="_blank" rel="noopener" aria-label="תעודת הכשרות בגודל מלא">
+    <a class="hang" href="img/kosher.webp" target="_blank" rel="noopener" aria-label="תעודת הכשרות בגודל מלא (נפתח בחלון חדש)">
       <svg class="hang__wire" viewBox="0 0 200 60" aria-hidden="true"><path d="M20 60 L100 6 L180 60" fill="none" stroke="#5b4636" stroke-width="1.6"/><circle cx="100" cy="6" r="5" fill="#8a7462"/><circle cx="99" cy="5" r="2" fill="#c9b8a6"/></svg>
       <figure class="frame">
         <div class="mat"><img src="img/kosher.webp" alt="תעודת כשרות מהדרין של שווארמה חנניה" width="1200" height="1697" loading="lazy"></div>
@@ -120,18 +123,18 @@
 
   <section class="visit" id="visit">
     <div class="visit__info reveal">
-      <p class="eyebrow">Visit</p>
+      <p class="eyebrow" lang="en">Visit</p>
       <h2>בואו לאכול</h2>
 
       <dl class="facts">
         <div><dt>כתובת</dt><dd>שדרות תל חי 88, קריית שמונה<br><span class="muted">בשורה של שי הספר</span></dd></div>
-        <div><dt>הזמנות ומשלוחים</dt><dd><a href="tel:+972522523104" class="link">052-2523104</a></dd></div>
+        <div><dt>הזמנות ומשלוחים</dt><dd><a href="tel:+972522523104" class="link" dir="ltr">052-2523104</a></dd></div>
         <div><dt>שעות</dt><dd><span class="todo">שעות פתיחה — לקבל מחנניה</span></dd></div>
         <div><dt>כשרות</dt><dd>כשר למהדרין · בשרי<br><span class="muted">הרבנות והמועצה הדתית קריית שמונה</span></dd></div>
       </dl>
 
       <div class="visit__cta">
-        <a class="btn" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%AA%D7%9C%20%D7%97%D7%99%2088%20%D7%A7%D7%A8%D7%99%D7%99%D7%AA%20%D7%A9%D7%9E%D7%95%D7%A0%D7%94&navigate=yes" target="_blank" rel="noopener">נווטו ב־Waze</a>
+        <a class="btn" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%AA%D7%9C%20%D7%97%D7%99%2088%20%D7%A7%D7%A8%D7%99%D7%99%D7%AA%20%D7%A9%D7%9E%D7%95%D7%A0%D7%94&navigate=yes" target="_blank" rel="noopener">נווטו ב־Waze <span class="sr">(נפתח בחלון חדש)</span></a>
         <a class="btn btn--ghost" href="tel:+972522523104">התקשרו</a>
       </div>
     </div>
@@ -147,13 +150,39 @@
 <footer class="foot">
   <img src="img/logo.webp" alt="" width="90" height="82">
   <p>שווארמה חנניה · שדרות תל חי 88, קריית שמונה</p>
+  <p><a href="accessibility.html" class="link">הצהרת נגישות</a></p>
 </footer>
 
-<div class="dock" aria-label="פעולות מהירות">
+<nav class="dock" aria-label="פעולות מהירות">
   <a href="tel:+972522523104">התקשרו</a>
-  <a href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%AA%D7%9C%20%D7%97%D7%99%2088%20%D7%A7%D7%A8%D7%99%D7%99%D7%AA%20%D7%A9%D7%9E%D7%95%D7%A0%D7%94&navigate=yes" target="_blank" rel="noopener">Waze</a>
-</div>
+  <a href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%AA%D7%9C%20%D7%97%D7%99%2088%20%D7%A7%D7%A8%D7%99%D7%99%D7%AA%20%D7%A9%D7%9E%D7%95%D7%A0%D7%94&navigate=yes" target="_blank" rel="noopener">Waze <span class="sr">(נפתח בחלון חדש)</span></a>
+</nav>
 
-<script src="main.js?v=13"></script>
+<button id="a11y-trigger" class="a11y-trigger" type="button" aria-expanded="false" aria-controls="a11y-panel" aria-keyshortcuts="Alt+A" aria-label="תפריט נגישות (Alt+A)">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.2" r="2.2"/><path d="M4 7.6l5.6 1.3v4.3l-2.3 7.3 2 .6 2.6-6.6h.2l2.6 6.6 2-.6-2.3-7.3V8.9L20 7.6l-.5-2-6.2 1.5h-2.6L4.5 5.6z"/></svg>
+</button>
+<div id="a11y-panel" class="a11y-panel" role="dialog" aria-labelledby="a11y-title" hidden>
+  <div class="a11y-panel__head">
+    <h2 id="a11y-title">התאמות נגישות</h2>
+    <button type="button" class="a11y-close" aria-label="סגירת תפריט הנגישות">✕</button>
+  </div>
+  <div class="a11y-grid">
+    <button type="button" data-pref="text">גודל טקסט</button>
+    <button type="button" data-pref="contrast">ניגודיות</button>
+    <button type="button" data-pref="lines">ריווח שורות</button>
+    <button type="button" data-pref="links" aria-pressed="false">הדגשת קישורים</button>
+    <button type="button" data-pref="headings" aria-pressed="false">הדגשת כותרות</button>
+    <button type="button" data-pref="font" aria-pressed="false">גופן קריא</button>
+    <button type="button" data-pref="motion" aria-pressed="false">עצירת אנימציות</button>
+    <button type="button" data-pref="cursor" aria-pressed="false">סמן גדול</button>
+  </div>
+  <div class="a11y-foot">
+    <button type="button" class="a11y-reset">איפוס הגדרות</button>
+    <a href="accessibility.html">הצהרת נגישות</a>
+  </div>
+</div>
+<div id="a11y-status" class="sr" role="status" aria-live="polite"></div>
+
+<script src="main.js?v=14"></script>
 </body>
 </html>
