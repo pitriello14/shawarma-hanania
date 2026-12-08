@@ -7,7 +7,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body,main{overflow-x:clip}
-body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:hidden;padding-bottom:76px}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:hidden;padding-bottom:56px}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--ember);outline-offset:3px}
@@ -63,7 +63,7 @@ h2{font-size:clamp(44px,8vw,88px)}
 .hero__scroll{position:absolute;bottom:22px;left:50%;translate:-50% 0;width:22px;height:34px;border:1.5px solid rgba(255,255,255,.7);border-radius:12px;display:none}
 .hero__scroll span{position:absolute;top:7px;left:50%;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:wheel 1.8s ease-in-out infinite}
 @keyframes wheel{50%{transform:translateY(8px);opacity:.3}}
-@media(max-width:899px){.hero__content{padding-bottom:150px}.hero .slider__dots{bottom:112px}}
+@media(max-width:899px){.hero__content{padding-bottom:120px}.hero .slider__dots{bottom:80px}}
 @media(min-width:900px){.hero__scroll{display:block}.hero .slide img{object-position:50% 45%}}
 
 /* nav over the dark hero, cream pill after scrolling */
@@ -171,8 +171,8 @@ h2{font-size:clamp(44px,8vw,88px)}
 .foot img{margin:0 auto 12px;width:90px;height:auto}
 
 /* mobile dock */
-.dock{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));inset-inline:12px;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:6px;background:var(--ink);border-radius:999px;box-shadow:0 10px 30px rgba(42,29,22,.3)}
-.dock a{text-align:center;color:var(--cream);font-weight:700;padding:13px;border-radius:999px}
+.dock{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:50%;translate:-50% 0;z-index:60;display:flex;gap:4px;padding:4px;background:rgba(29,20,15,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 8px 22px rgba(42,29,22,.28)}
+.dock a{color:var(--cream);font-weight:700;font-size:14px;padding:9px 18px;border-radius:999px;white-space:nowrap}
 .dock a:first-child{background:var(--ember)}
 @media(min-width:900px){.dock{display:none}body{padding-bottom:0}}
 

@@ -1,8 +1,3 @@
-// floating pill header
-const nav = document.getElementById('nav');
-const onScroll = () => nav.classList.toggle('is-pill', scrollY > 40);
-addEventListener('scroll', onScroll, { passive: true }); onScroll();
-
 // reveals
 const io = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
