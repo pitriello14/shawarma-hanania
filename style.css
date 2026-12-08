@@ -97,9 +97,17 @@ h2{font-size:clamp(44px,8vw,88px)}
 .ribbon__inner span:nth-child(even){color:var(--saffron)}
 @keyframes slide{to{transform:translateX(50%)}}
 
-/* intro */
-.intro{padding:clamp(70px,12vw,140px) var(--pad);max-width:1000px;margin:auto}
-.intro p{font:500 clamp(26px,4.4vw,48px)/1.25 var(--serif);text-wrap:balance}
+/* intro: one big statement */
+.intro{padding:clamp(64px,11vw,130px) var(--pad);text-align:center}
+.intro__kicker{font:600 13px/1 var(--sans);letter-spacing:.18em;color:var(--ember);margin-bottom:22px}
+.intro__big{font:800 clamp(46px,13vw,124px)/.98 var(--serif);letter-spacing:-.025em}
+.intro__big .ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.intro__big .ln > span{display:inline-block;transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.75,.2,1)}
+.intro__big .ln:nth-child(2) > span{transition-delay:.12s}.intro__big .ln:nth-child(3) > span{transition-delay:.24s}
+.intro.in .ln > span{transform:none}
+.intro__big em{font-style:normal;color:var(--ember)}
+.intro__small{color:var(--muted);font-size:18px;margin-top:22px}
+@media(max-width:599px){.intro__big .ln{display:block}}
 
 /* menu */
 .menu{padding:clamp(70px,10vw,120px) var(--pad);display:grid;gap:44px}

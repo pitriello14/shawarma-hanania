@@ -2,7 +2,7 @@
 const io = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
 }, { threshold: 0.15 });
-document.querySelectorAll('.reveal, .g').forEach(el => io.observe(el));
+document.querySelectorAll('.reveal, .g, .intro').forEach(el => io.observe(el));
 
 // hero slider: swipeable, auto-advances sideways
 const track = document.querySelector('.slider__track');
